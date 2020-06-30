@@ -1,0 +1,11 @@
+Specialization assignment of currently active team members (project contributors), will split categories when we have more data
+
+| Category | Priority | Congestion | Members |
+| - | - | - | - |
+| Game Design | Vital (needs to be iteratively worked on, vital for planning) | None | (None) |
+| Planning | Vital (task planning needs more communication) | Low | [@scscgit](https://github.com/scscgit) |
+| Development | High (easy to parallelize, waiting for specification) | Medium | (Multiple members, TODO) |
+| Art | High (always a high demand for artists) | Low | (Multiple members, TODO) |
+| DevOps | Very High (reduces development overhead, required before publishing) | Medium | [@scscgit](https://github.com/scscgit) |
+| Quality Assurance | None (waiting for implementation) | None | (None) |
+| Meta | High (structure is being formed) | Medium (looking for suggestions)| [@scscgit](https://github.com/scscgit) |
