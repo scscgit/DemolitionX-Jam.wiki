@@ -6,6 +6,19 @@ TODO:
 
 # Intentions
 
+## Design an architecture to handle car collisions in a high-latency environment
+
+* We want to create a competitive game environment (reward players without lags and not the opposite, avoid the ability to cheat).
+* Players who have a large latency (spike) should be able to play with a zero local latency as long as there's no conflict, interpolating the changes in a physically possible manner, so that their actions don't look impossible from the view of other players.
+* https://youtu.be/Z9X4lysFr64?t=3289
+  * Q: In situations where you have two objects owned by different players, such as cars interacting with each other, they both collide with each other's version in the past.
+  * A: There's no solution to that problem. (You need to minimize the latency as much as possible.)
+* Valve's Source game engine solution
+  * https://developer.valvesoftware.com/wiki/Source_Multiplayer_Networking#Lag_compensation
+  * https://developer.valvesoftware.com/wiki/Interpolation
+  * https://developer.valvesoftware.com/wiki/Lag_compensation
+  * https://developer.valvesoftware.com/wiki/Prediction
+
 ## Research and compare multiplayer gameplay solutions
 
 * Our priority is the option to customize and edit server-sided logic (using open-source framework) while being able to scale (using any cloud provider) without any limit or additional costs.
