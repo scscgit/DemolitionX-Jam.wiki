@@ -23,7 +23,7 @@ TODO:
 * Must be multi-player aware by supporting scenarios with multiple clients.
 * As a reference to take inspiration, Mirror has their own internal library tests at https://github.com/vis2k/Mirror/tree/master/Assets/Mirror/Tests
 
-## Research available (Mirror) server hosting options (VPS, e.g. Linux server)
+## Research available (Mirror) server hosting options (VPS, e.g. Linux server) & monitoring
 
 * Both Mirror server hosting and back-end hosting should be preferably supported by the same service, being as feature-rich and scalable as possible.
 * Free web hostings are usually only for PHP pages (because they run on Apache HTTP Server).
@@ -31,3 +31,4 @@ TODO:
 * Heroku supports free hosting with 550-1,000 dyno hours per month: https://www.heroku.com/pricing 
   * Need to research how to deploy Mirror server (Docker?), and to setup CD pipeline
 * Need to research HTTPS certificate automation scripts, e.g. to use Let's Encrypt and regenerate every 3 months using DNS validation
+* PlayFab tutorial: https://docs.google.com/document/d/1ZgtDsgTcccyj25jSZgQPJ3_gnUCaOqQoJ9cvay2IfV4
