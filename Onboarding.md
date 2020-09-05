@@ -9,20 +9,20 @@ To provide some background, this project has started as a [Game Jam called Ludum
 
 ### This is an open-source game development project
 
-Sharing the entire project as open-source makes our priorities **opposite** from closed-source games in that we prefer **transparency, collaboration and honesty**, instead of isolation, secrecy, or denying others to use our results for any selfish reasons. This means our primary motivation isn't profit, so we're looking for members who **value non-monetary benefits** including knowledge transfer, opportunity to gain experience and feedback by working within a larger project instead of starting from scratch, and a collaboration between projects in the form of modular and re-usable solutions. If you see any value in the last point, and you have the experience of using open-source libraries, then you probably understand the advantages of sharing some modules with others, as you receive value back in the form of maintenance, improvements or feedback, without any expenses on your side. We're trying to take this one step beyond, serving also as an example, or a template of a complete game, enabling developers to bootstrap their own game more easily while avoiding hidden traps along the way. Even though you're always free to take a snapshot and copy our current project and make own game in secret, we hope that you will see **more value** in taking a more active role, collaborating with us to develop and integrate new features together.
+Sharing the entire project as open-source makes our priorities **opposite** from closed-source games in that we prefer **transparency, collaboration and honesty**, instead of isolation, secrecy, or denying others to use our results for any selfish reasons. This means our primary motivation isn't profit, so we're looking for members who **value non-monetary benefits** including knowledge transfer, opportunity to gain experience and feedback by working within a larger project instead of starting from scratch, and a collaboration between projects in the form of modular and re-usable solutions. If you see any value in the last point, and you have the experience of using open-source libraries, then you probably understand the advantages of sharing some modules with others, as you receive value back in the form of maintenance, improvements or feedback, without any expenses on your side. We're trying to take this one step beyond, serving also as an example, or a template of a complete game, enabling developers to bootstrap their own game more easily while avoiding hidden traps along the way. Even though you're always free to take a snapshot, copy our current project and secretly make your own game without sharing anything, we hope that you will see **more value** in taking a more active role, collaborating with us to develop and integrate new features together.
 
 ### We develop a multiplayer game using Mirror
 
 TODO
 
-## Guides to set up environment
+## Guides to set up development environment
 
 ### Version Control
 
-* Our project uses Git, which you should install from https://git-scm.com/downloads, adding Git GUI and Git Bash option to your Explorer's RightClick context menu
+* Our project uses Git, which you should install from https://git-scm.com/downloads, adding Git GUI and Git Bash option to your Explorer's right-click context menu
 * Please use rebase instead of merge by default, by executing this configuration in Git Bash: `git config --global pull.rebase true`
 * There is an easy-to-use GUI for beginners at https://desktop.github.com/ (but it has many issues, lacks some important features, and is too simple if you know what you're doing)
-* Using Git "correctly" definitely isn't easy, and you will need to learn by practice
+* Using Git "correctly" definitely [isn't easy](https://stevebennett.me/2012/02/24/10-things-i-hate-about-git/), and you will need to learn by ~practice~ making mistakes and getting stuck, but it'll be easier to just ask us for help
 
 ### Set up Unity environment
 
@@ -43,4 +43,4 @@ There are following C# IDEs to pick from:
 * [Visual Studio Community](https://visualstudio.microsoft.com/vs/community/) - Free from Microsoft, originally the only C# IDE. Hated by many, but gets the job done.
 * [Visual Studio Code](https://code.visualstudio.com/) - Free & open-source, light and universal IDE with C# as an extension. A fine choice.
 
-Make sure your IDE is configured to use our project code style guidelines (TODO)
+Make sure your IDE is configured to use our project code style guidelines, specifically you should use our Editorconfig rules, and following a standard Unity/C# code style similar to our existing code. We'll add an automated code quality checking tool later, which will analyze each commit and report any issues.
