@@ -9,3 +9,11 @@ Specialization assignment of currently active team members (project contributors
 | DevOps | Very High (reduces development overhead, required before publishing) | Medium | [@scscgit](https://github.com/scscgit) |
 | Quality Assurance | None (waiting for implementation) | None | (None) |
 | Meta | High (structure is being formed) | Medium (looking for suggestions)| [@scscgit](https://github.com/scscgit) |
+
+# Intentions
+
+## Set up a system to schedule Mob Programming Session meetings
+
+* Calendly exposes a public link where anyone can schedule a meeting in your predefined time intervals with a specified duration.
+* However, it's hard to watch the entries and there seems to be no way to copy the entries into your calendar (e.g. Outlook) without reading all of your entries.
+  * https://help.calendly.com/hc/en-us/community/posts/360026107574-How-do-I-view-calendar
