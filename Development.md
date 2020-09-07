@@ -26,6 +26,7 @@ TODO:
 * Here are some [Reddit comments regarding hosting authoritative server](https://www.reddit.com/r/Unity3D/comments/9hzkk7/no_good_way_to_do_authoritative_server/e6g0cto/).
 * Hosting Mirror on multiple servers may require running separate instances and manually handling forwarding to their IPs at the level of matchmaking, which has no official support and is just a workaround developers need to do.
 * [Epic Online Services](https://dev.epicgames.com/en-US/services) ([docs](https://dev.epicgames.com/docs/services/en-US/Overview/index.html)) can also be considered as an alternative, and we need to research the feasibility of upgrade by comparing the differences, as it also supports Unity and provides unlimited free hosting with no catch (saving us the troubles we'll have with Mirror hosting).
+* Current alternatives that support DOTS are Unity's experimental [NetCode](https://docs.unity3d.com/Packages/com.unity.netcode@0.0/manual/getting-started.html) and vis2k's [DOTSNET](https://forum.unity.com/threads/dotsnet-high-performance-unity-ecs-networking-from-the-creator-of-mirror.880777/#post-5836108), which isn't compatible with open-source projects and costs $100/user without any multi-entity license.
 
 ## Research and compare backend persistence and account management solutions, along with options of their scalable deployment
 
