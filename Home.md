@@ -7,6 +7,8 @@ Welcome to the DemolitionX-Jam wiki! We will document relevant information neede
 * [Art](Art) - Initiatives regarding visual graphics, 3D modeling, map/scene organization, and the music composition along with sound effects
 * [DevOps](DevOps) - Initiatives regarding supporting developers by CI/CD (running automated tests, building the game), hosting the server or websites, setting up environments
 * [Quality Assurance](Quality_Assurance) - Initiatives regarding testing the game, reporting bugs, preventing issues, ensuring correct dependencies
+* [Public Relations](Public_Relations) - Networking for purposes of collaboration or any forms of advertisement
+* [Business & Marketing](Business_&_Marketing) - Details and routine steps used by our business processes, including both the investments and generating profit
 * [Meta](Meta) - Just like this wiki organizes all current processes, the process of setting up and improving the efficiency of processes themselves has its own place here
 
 As an experiment, I suggest to also try a use-case driven, intention-based structure under each category, so that instead of only documenting critical information, you can document your approach in the form of re-usable actions, which other members may also want to execute in the future. For example, when you start to work on something, you define it as generically as possible, and then track your steps along with any points of decision. That way you can also leave an incomplete task (intention) with a description of why and how you want to do something, and have other members look at your approach, filling in any details or pointing out a better solution to the same problem. This way our documentation will grow, collecting any knowledge found along the way :)
