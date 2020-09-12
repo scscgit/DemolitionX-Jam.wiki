@@ -12,8 +12,15 @@ Specialization assignment of currently active team members (project contributors
 
 # Intentions
 
-## Set up a system to schedule Mob Programming Session meetings
+## Choose a tool to schedule meetings
 
-* Calendly exposes a public link where anyone can schedule a meeting in your predefined time intervals with a specified duration.
+* Goals
+> Set up a system to schedule Mob Programming Session meetings
+
+* Requirements
+> Compatible with existing calendar solutions, no installation of third party software
+
+* **Calendly** < https://calendly.com/ > exposes a public link where anyone can schedule a meeting in your predefined time intervals with a specified duration.
 * However, it's hard to watch the entries and there seems to be no way to copy the entries into your calendar (e.g. Outlook) without reading all of your entries.
   * https://help.calendly.com/hc/en-us/community/posts/360026107574-How-do-I-view-calendar
+* **Setmore** < https://www.setmore.com/ > seems to be free and has other business-oriented features
