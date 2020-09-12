@@ -31,5 +31,7 @@ TODO:
 * We need something that can be cheap as long as we have low (zero) server load, so we can develop and test over a real server.
 * Heroku supports free hosting with 550-1,000 dyno hours per month: https://www.heroku.com/pricing 
   * Need to research how to deploy Mirror server (Docker?), and to setup CD pipeline
+* Heroku may be more expensive than AWS in the long-term: https://railsware.com/blog/heroku-vs-aws-which-paas-hosting-to-choose/
+  * GameLift: hourly Spot and On-Demand prices may be cheaper: https://aws.amazon.com/gamelift/pricing/
 * Need to research HTTPS certificate automation scripts, e.g. to use Let's Encrypt and regenerate every 3 months using DNS validation
 * PlayFab tutorial: https://docs.google.com/document/d/1ZgtDsgTcccyj25jSZgQPJ3_gnUCaOqQoJ9cvay2IfV4
