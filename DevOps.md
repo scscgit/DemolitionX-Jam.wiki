@@ -33,5 +33,7 @@ TODO:
   * Need to research how to deploy Mirror server (Docker?), and to setup CD pipeline
 * Heroku may be more expensive than AWS in the long-term: https://railsware.com/blog/heroku-vs-aws-which-paas-hosting-to-choose/
   * GameLift: hourly Spot and On-Demand prices may be cheaper: https://aws.amazon.com/gamelift/pricing/
+* AWS has issues with being unable to configure billing limits, making it stressful to manage account with a credit card
+* Serverless manifesto to describe ideal hosting conditions: https://www.serverless.com/learn/manifesto/
 * Need to research HTTPS certificate automation scripts, e.g. to use Let's Encrypt and regenerate every 3 months using DNS validation
 * PlayFab tutorial: https://docs.google.com/document/d/1ZgtDsgTcccyj25jSZgQPJ3_gnUCaOqQoJ9cvay2IfV4
